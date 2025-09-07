@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Регистрация — Tic Tac Toe</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<main class="container narrow">
+    <h1>Регистрация</h1>
+    <p class="sub">Создайте новый аккаунт</p>
+    <form data-auth="register" class="auth-form" autocomplete="off">
+        <label class="fld">Логин
+            <input id="login" name="login" minlength="3" maxlength="20" required placeholder="login" />
+        </label>
+        <label class="fld">Пароль
+            <input id="password" name="password" type="password" minlength="3" maxlength="30" required placeholder="••••" />
+        </label>
+        <div class="actions">
+            <button class="btn" type="submit">Создать</button>
+            <a class="link-alt" href="/authorize">У меня уже есть аккаунт</a>
+        </div>
+        <div id="authStatus" class="status"></div>
+    </form>
+</main>
+<script src="/auth.js" defer></script>
+</body>
+</html>
+
